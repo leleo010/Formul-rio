@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulário</title>
+</head>
+<body>
+    <div>
+        <h1>cadastro de usuário</h1>
+        <form action="">
+            <label for="deseja descobrir que jogador do palmeiras vc seria?">deseja descobrir que jogador do palmeiras vc seria? </label>
+                <input type="text">
+            <label for="nome">nome </label>
+                <input type="text">
+            <label for="endereço">endereço</label>
+                <input type="text">
+            <label for="cpf">cpf </label>
+                <input type="text">
+            <label for="renda mensal">renda mensal </label>
+                <input type="text">
+            <label for="número de telefone">número de telefone </label>
+                <input type="text">
+            <label for="informe seu email">informe seu email</label>
+                <input type="text">
+            <label for="se importaria se fosse realizadas compras no seu nome?">se importaria se fosse realizadas compras no seu nome</label>
+                <input type="text">
+            <label for="estado">estado</label>
+                <select name="estado" id="estado">
+                    <option value="PR">PR</option>
+                    <option value="AC">AC</option>
+                    <option value="AL">AL</option>
+                    <option value="AP">AP</option>
+                    <option value="AM">AM</option>
+                    <option value="BA">BA</option>
+                    <option value="CE">CE</option>
+                    <option value="DF">DF</option>
+                    <option value="ES">ES</option>
+                    <option value="GO">GO</option>
+                    <option value="MA">MA</option>
+                    <option value="MT">MT</option>
+                </select>
+        </form>
+    </div>
+    
+</body>
+</html>
+
